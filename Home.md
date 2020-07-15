@@ -6,7 +6,7 @@ Welcome to the Memory_log wiki!
 # 팀원 소개:
 ### 경두현:
 ### 변민우: https://github.com/bombamong
-### 김현규:
+### 김현규: https://github.com/khgkimhyungyu
 ### 김소현: https://github.com/sokim1616
 
 # Node version:
