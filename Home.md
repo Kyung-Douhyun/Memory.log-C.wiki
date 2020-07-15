@@ -8,3 +8,6 @@ Memory.log는 여행을 하며 순간순간의 기록을 남길 수 있는 휴�
 ### 변민우:
 ### 김현규:
 ### 김소현: https://github.com/sokim1616
+
+# Node version:
+## 12.18.2
