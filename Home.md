@@ -5,7 +5,7 @@ Memory.log는 여행을 하며 순간순간의 기록:camera_flash:을 남길 �
 
 # 팀원 소개:
 ### 경두현:
-### 변민우:
+### 변민우: https://github.com/bombamong
 ### 김현규:
 ### 김소현: https://github.com/sokim1616
 
