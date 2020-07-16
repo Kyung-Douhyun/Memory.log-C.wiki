@@ -12,14 +12,12 @@ Welcome to the Memory_log wiki!
 # Requirements
 ### Bare minimum requirements
 
-아래 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다: 
-
 - Camera 기능
 - 사진에 노트 작성
 - 찍은 사진 유저의 스토리보드에 올리는거
 - 로그인 기능 (회원가입, 로그인, 로그아웃, JWT)
 
-
+상기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다: 
 
 ### Advanced
 
