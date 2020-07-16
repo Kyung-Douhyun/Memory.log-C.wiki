@@ -22,7 +22,7 @@ Welcome to the Memory_log wiki!
 ### Advanced
 
 * 지도에 마킹 (사진 위치에 따라 표시해주는 기능)
-* Following 기능
+* 친구 추가 / 삭제 기능
 * 친구 스토리보드 보기
 * User Setting
   * 프로필 사진
