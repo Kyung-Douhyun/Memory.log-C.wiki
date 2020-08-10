@@ -10,9 +10,9 @@
 * [Reference Table](https://github.com/codestates/Memory_log-client/wiki/7.-References)
 
 ## Project Blueprint
-* [Prototype](https://github.com/codestates/Memory_log-client/wiki/Project-Blueprint#prototype)
-* [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Project-Blueprint#wireframe)
-* [API Docs]()
-* [DB Schema]()
-* [Flow Chart](https://github.com/codestates/Memory_log-client/wiki/Project-Blueprint#flowchart)
+* [Prototype](https://github.com/codestates/Memory_log-client/wiki/Prototype)
+* [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Wireframe)
+* [API Docs](https://github.com/codestates/Memory_log-client/wiki/API-Docs)
+* [DB Schema](https://github.com/codestates/Memory_log-client/wiki/DB-Schema)
+* [Flow Chart](https://github.com/codestates/Memory_log-client/wiki/Flow-Chart)
 
