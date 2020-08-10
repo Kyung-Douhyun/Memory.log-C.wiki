@@ -8,7 +8,4 @@
 ![worldmap](https://user-images.githubusercontent.com/62509525/87631268-fdb5bf80-c771-11ea-8f3b-afb5c9fd88d6.jpg)
 ![recommendation](https://user-images.githubusercontent.com/62509525/87631525-7288f980-c772-11ea-88ef-68a86e23b287.jpg)
 
-# Flowchart
-![SS_FLOWCHART](https://user-images.githubusercontent.com/48914716/87493939-d33c0780-c688-11ea-8016-d07041030f75.png)
-
 
