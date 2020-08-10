@@ -3,7 +3,7 @@
 * [팀 소개](https://github.com/codestates/Memory_log-client/wiki#-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C-)
 * [Requirements](https://github.com/codestates/Memory_log-client/wiki#requirements)
 * [Project Skeleton]()
-* [Tech Stacks]()
+* [Tech Stacks](https://github.com/codestates/Memory_log-client/wiki#tech-stack)
 * [Team Rule](https://github.com/codestates/Memory_log-client/wiki/Home/_edit#team-rules)
 
 ## [References](https://github.com/codestates/Memory_log-client/wiki/7.-References)
