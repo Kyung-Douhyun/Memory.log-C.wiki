@@ -2,10 +2,10 @@
 
 # 프로젝트 소개:
 
-### LOGO
+## LOGO
 <img src=https://user-images.githubusercontent.com/48914716/89749904-b0283a80-db04-11ea-9a9f-827a9cecea8c.png width=200 height=200 />
 
-### About
+## About
 여행 도중 찍었던 사진을 나중에 다시 보면서,
 
 '이때는 어떤 생각을 하며 이 사진을 찍었을까?’ 라는 생각이 들었던 적이 있나요?
