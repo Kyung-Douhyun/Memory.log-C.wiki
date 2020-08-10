@@ -90,7 +90,7 @@
     </ul>
       <li>Q & A 부분, 사용자의 이메일 전송기능</li>
       <li>사진 공유기능 basic</li>
-      <li>친구리스트 stack, basic 구성</li>
+      <li>친구리스트 basic stack skeleton 구성</li>
     </ol>
 </ul>
 </details>
