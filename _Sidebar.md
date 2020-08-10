@@ -14,5 +14,5 @@
 * [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Project-Blueprint#wireframe)
 * [API Docs]()
 * [DB Schema]()
-* [Flow Chart]()
+* [Flow Chart](https://github.com/codestates/Memory_log-client/wiki/Project-Blueprint#flowchart)
 
