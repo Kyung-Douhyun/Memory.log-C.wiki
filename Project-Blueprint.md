@@ -20,12 +20,6 @@
 ![WireFrame_09](https://user-images.githubusercontent.com/58412533/87548656-c3074500-c6e7-11ea-9141-56fd6c123b11.png)
 ![WireFrame_10](https://user-images.githubusercontent.com/58412533/87614718-ccc29400-c74b-11ea-911d-0c477dad6255.png)
 
-# Flowchart
-![SS_FLOWCHART](https://user-images.githubusercontent.com/48914716/87493939-d33c0780-c688-11ea-8016-d07041030f75.png)
-
-# DB Schema
-![SS_DB_DIAGRAM](https://user-images.githubusercontent.com/48914716/87508118-a0eed200-c6a9-11ea-98d6-af89aa1ca359.png)
-
 # API Document
 [Memory.log API Documents](https://app.gitbook.com/@spaces-1/s/memorylo/)
 
@@ -42,3 +36,11 @@
 ![A11C853712](https://user-images.githubusercontent.com/48914716/87520300-b968e780-c6bd-11ea-84fc-2add5d8ad6f1.jpeg)
 ![A11C853713](https://user-images.githubusercontent.com/48914716/87520301-b968e780-c6bd-11ea-8c78-de8f82e433f2.jpeg)
 ![A11C853714](https://user-images.githubusercontent.com/48914716/87520303-ba017e00-c6bd-11ea-943c-871a448f6109.jpeg)
+
+# DB Schema
+![SS_DB_DIAGRAM](https://user-images.githubusercontent.com/48914716/87508118-a0eed200-c6a9-11ea-98d6-af89aa1ca359.png)
+
+# Flowchart
+![SS_FLOWCHART](https://user-images.githubusercontent.com/48914716/87493939-d33c0780-c688-11ea-8016-d07041030f75.png)
+
+
