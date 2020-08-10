@@ -131,31 +131,31 @@
 
 # Team Rules:
 
-1. PR 형식 - 
-<br/> ex) [Client] / #88 / edit: readme
+### PR 형식
+- [Client] / #88 / edit: readme
 
-2. Commit message 형식 - :zap:gitmoji:fire:
-<br/> [title] / body 
-<br/> ex) edit: readme
-<br/> 참고 자료: https://gitmoji.carloscuesta.me/
+### Commit message 형식 - :zap:gitmoji:fire:
+- [title] / body 
+- edit: readme
+- [참고 자료](https://gitmoji.carloscuesta.me/)
 
-3. branch 이름 형식 - 
-<br/> ex) feat / login 
-<br/> ex) fix / readme
-<br/> 참고 자료: https://hyeran-story.tistory.com/99
+### branch 이름 형식 - 
+- feat / login 
+- fix / readme
+- [참고 자료](https://hyeran-story.tistory.com/99)
 
-4. 변수 이름 - Camel-case 
-<br/> ex) clientLogin
+### 변수 이름 - Camel-case 
+- clientLogin
 
-5. 파일 & 생성자 이름 - Pascal-case 
-<br/> ex) ClientSide
+### 파일 & 생성자 이름 - Pascal-case 
+- ClientSide
 
-6. node & npm 버전 통일 - 
-<br/> Node v12.18.2 
-<br/> NPM v6.14.5
+### node & npm 버전 통일 - 
+- Node v12.18.2 
+- NPM v6.14.5
 
-7. lint -
-<br/> recommended
+### lint -
+- recommended
 
 # Node version:
 ### V12.18.2
