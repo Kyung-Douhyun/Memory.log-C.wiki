@@ -69,12 +69,28 @@
   <li>Position: Front-End</li>
   <li>Stack: React Native, React Navigation, React Hooks, Typescript</li>
   <li><span>Contributions</span>
-    <ol>
-      <li>something1</li>
-      <li>something2</li>
-      <li>something3</li>
-      <li>something4</li>
-      <li>something5</li>
+    <ul>
+      <li>
+    <strong>초기 맵 구현</strong>
+    <ul>
+      <li>사용자 위치기반 Geolocation</li>
+      <li>사용자 위치에 대한 마커 표시</li>
+      <li>현재 위치 마커에  description</li>
+      </li>
+    </ul>
+  </li>
+      <ul>
+      <li>
+    <strong>초기 Config page About 구현</strong>
+    <ul>
+      <li>Config page skeleton</li>
+      <li>Modal 을 통한 app 사용법 적용</li>
+      <li>Meet our Crew basic 구성</li>
+      </li>
+    </ul>
+      <li>Q & A 부분, 사용자의 이메일 전송기능</li>
+      <li>사진 공유기능 basic</li>
+      <li>친구리스트 stack, basic 구성</li>
     </ol>
 </ul>
 </details>
