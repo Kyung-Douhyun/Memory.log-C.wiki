@@ -11,7 +11,7 @@
 
 ## Project Blueprint
 * [Prototype](https://github.com/codestates/Memory_log-client/wiki/Project-Blueprint#prototype)
-* [Wireframe]()
+* [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Project-Blueprint#wireframe)
 * [API Docs]()
 * [DB Schema]()
 * [Flow Chart]()
