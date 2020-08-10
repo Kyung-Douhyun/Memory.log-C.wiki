@@ -5,5 +5,5 @@
 ### Client-Side flow chart[DYNAMIC]
 ![ezgif com-resize](https://user-images.githubusercontent.com/48914716/89759821-fcd03d80-db25-11ea-9ae0-4551a06b0607.gif)
 
-### Client-Side flow chart[DYNAMIC
-![ezgif com-resize (1)](https://user-images.githubusercontent.com/48914716/89760007-56d10300-db26-11ea-922a-91d1eb72a4ad.gif)]
+### Server-Side flow chart[DYNAMIC]
+![ezgif com-resize (1)](https://user-images.githubusercontent.com/48914716/89760007-56d10300-db26-11ea-922a-91d1eb72a4ad.gif)
