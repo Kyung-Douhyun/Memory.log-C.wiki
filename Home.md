@@ -87,13 +87,50 @@
   <li>Position:</li>
   <li>Stack</li>
   <li><span>Contributions</span>
-    <ol>
-      <li>something1</li>
-      <li>something2</li>
-      <li>something3</li>
-      <li>something4</li>
-      <li>something5</li>
-    </ol>
+<ol>
+	<li><strong>로그인(signin, signup and signout)</strong>
+	    <li>Signin (non-social login)</li>
+	    <li>Signup screen</li>
+	    <li>Custom Toast component
+	        <li>표시되는 메세지와 클릭시 실행되는 함수 props 로 받는 컴퍼넌트<li>
+	    </li>
+	</li>
+
+	<li><strong>카메라</strong>
+	    <li>사진 찍기 기능</li>
+	    <li>사진 저장 기능 (서버 전달)</li>
+	    <li>사진 미리보기
+	        <li>사진 미리보기 modal<li>
+	        <li>사진에 대한 description 작성<li>
+	    </li>
+	</li>
+	<li><strong>스토리보드</strong>
+	    <li>유저 사진 렌더링</li>
+	    <li>사진 미리보기
+	        <li>사진 description 업데이트<li>
+	    </li>
+	    <li>사진 삭제
+	        <li>여러 장 동시 삭제<li>
+	    </li>
+	    <li>사진 공유</li>
+	</li>	
+	<li><strong>지도</strong>
+	    <li>사진 location 데이터로 지도에  마커 표시</li>
+	    <li>마커 선택 시 콜아웃 컴퍼넌트 렌더링
+	        <li>콜아웃 컴퍼넌트 뒤집기<li>
+	    </li>
+	    <li>위성 모드</li>
+	    <li>위치 추적 모드</li>
+	</li>
+	<li><strong>FocusAwareStatusBar</strong>
+	    <li>배경에 따라 스테이터스 바 변경</li>
+	</li>
+		<li><strong>유저 프로필</strong>
+	    <li>유저 사진, 이메일과 상태 메세지 표시</li>
+	    <li>상태 메세지 업데이트 모달</li>
+	    <li>유저 프로필 사진 업데이트</li>
+	</li>		
+</ol>
 </ul>
 </details>
 
