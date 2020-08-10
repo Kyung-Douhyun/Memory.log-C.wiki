@@ -140,18 +140,14 @@
 # Project Skeleton
 
 ### PROTOTYPE
-<details>
-  <summary> </summary>
-
-<img src=https://user-images.githubusercontent.com/48914716/89754698-db685500-db17-11ea-9fcc-af4107818769.jpg/>
-<img src=https://user-images.githubusercontent.com/48914716/89754704-de634580-db17-11ea-845a-a7752bf1e107.jpg/>
-<img src=https://user-images.githubusercontent.com/48914716/89754708-df947280-db17-11ea-9e63-dfe012171894.jpg/>
-<img src=https://user-images.githubusercontent.com/48914716/89754710-e02d0900-db17-11ea-81e0-2d7392e06c38.jpg/>
-<img src=https://user-images.githubusercontent.com/48914716/89754711-e02d0900-db17-11ea-99f2-f2ba9a9c1f82.jpg/>
-<img src=https://user-images.githubusercontent.com/48914716/89754712-e0c59f80-db17-11ea-9f7a-8c561416fcf6.jpg/>
-<img src=https://user-images.githubusercontent.com/48914716/89754714-e0c59f80-db17-11ea-82ba-7b0f6093e8c8.jpg/>
-<img src=https://user-images.githubusercontent.com/48914716/89754716-e15e3600-db17-11ea-9446-92d14c47f93a.jpg/>
-</details>
+![](https://user-images.githubusercontent.com/48914716/89754698-db685500-db17-11ea-9fcc-af4107818769.jpg)
+![](https://user-images.githubusercontent.com/48914716/89754704-de634580-db17-11ea-845a-a7752bf1e107.jpg)
+![](https://user-images.githubusercontent.com/48914716/89754708-df947280-db17-11ea-9e63-dfe012171894.jpg)
+![](https://user-images.githubusercontent.com/48914716/89754710-e02d0900-db17-11ea-81e0-2d7392e06c38.jpg)
+![](https://user-images.githubusercontent.com/48914716/89754711-e02d0900-db17-11ea-99f2-f2ba9a9c1f82.jpg)
+![](https://user-images.githubusercontent.com/48914716/89754712-e0c59f80-db17-11ea-9f7a-8c561416fcf6.jpg)
+![](https://user-images.githubusercontent.com/48914716/89754714-e0c59f80-db17-11ea-82ba-7b0f6093e8c8.jpg)
+![](https://user-images.githubusercontent.com/48914716/89754716-e15e3600-db17-11ea-9446-92d14c47f93a.jpg)
 
 ### WIREFRAME
 <details>
