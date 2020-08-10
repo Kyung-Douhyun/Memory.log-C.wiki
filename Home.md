@@ -137,45 +137,6 @@
   </ul>
 </details>
 
-# Project Skeleton
-
-### PROTOTYPE
-![](https://user-images.githubusercontent.com/48914716/89754698-db685500-db17-11ea-9fcc-af4107818769.jpg)
-![](https://user-images.githubusercontent.com/48914716/89754704-de634580-db17-11ea-845a-a7752bf1e107.jpg)
-![](https://user-images.githubusercontent.com/48914716/89754708-df947280-db17-11ea-9e63-dfe012171894.jpg)
-![](https://user-images.githubusercontent.com/48914716/89754710-e02d0900-db17-11ea-81e0-2d7392e06c38.jpg)
-![](https://user-images.githubusercontent.com/48914716/89754711-e02d0900-db17-11ea-99f2-f2ba9a9c1f82.jpg)
-![](https://user-images.githubusercontent.com/48914716/89754712-e0c59f80-db17-11ea-9f7a-8c561416fcf6.jpg)
-![](https://user-images.githubusercontent.com/48914716/89754714-e0c59f80-db17-11ea-82ba-7b0f6093e8c8.jpg)
-![](https://user-images.githubusercontent.com/48914716/89754716-e15e3600-db17-11ea-9446-92d14c47f93a.jpg)
-
-### WIREFRAME
-![WireFrame_01](https://user-images.githubusercontent.com/58412533/87508777-16a76d80-c6ab-11ea-9d00-5f25f924c3b5.png)
-![WireFrame_02](https://user-images.githubusercontent.com/58412533/87508781-18713100-c6ab-11ea-92d6-bdfd722cd660.png)
-![WireFrame_03](https://user-images.githubusercontent.com/58412533/87508782-1909c780-c6ab-11ea-9f31-54ae60745437.png)
-![WireFrame_04](https://user-images.githubusercontent.com/58412533/87508784-19a25e00-c6ab-11ea-84ee-0e676dce374d.png)
-![WireFrame_05](https://user-images.githubusercontent.com/58412533/87508787-1a3af480-c6ab-11ea-8594-1d8fb4d0cc79.png)
-![WireFrame_06](https://user-images.githubusercontent.com/58412533/87614754-df3ccd80-c74b-11ea-9304-3daf169b19c6.png)
-![WireFrame_07](https://user-images.githubusercontent.com/58412533/87548648-c0a4eb00-c6e7-11ea-9a80-0cec8165bf34.png)
-![WireFrame_08](https://user-images.githubusercontent.com/58412533/87548653-c26eae80-c6e7-11ea-9a36-1df0e708801c.png)
-![WireFrame_09](https://user-images.githubusercontent.com/58412533/87548656-c3074500-c6e7-11ea-9141-56fd6c123b11.png)
-![WireFrame_10](https://user-images.githubusercontent.com/58412533/87614718-ccc29400-c74b-11ea-911d-0c477dad6255.png)
-
-### DB SCHEMA
-<details>
-  <summary> </summary>
-</details>
-
-### API DOCS
-<details>
-  <summary> </summary>
-</details>
-
-### FLOW CHART
-<details>
-  <summary> </summary>
-</details>
-
 # Team Rules:
 
 ### PR 형식
