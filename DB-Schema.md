@@ -1,2 +1,2 @@
 # DB Schema
-![SS_DB_DIAGRAM](https://user-images.githubusercontent.com/48914716/87508118-a0eed200-c6a9-11ea-98d6-af89aa1ca359.png)
+![memorylog_db_dschema](https://user-images.githubusercontent.com/58412533/89765812-052e7580-db32-11ea-92b8-89a8f325e74c.png)
