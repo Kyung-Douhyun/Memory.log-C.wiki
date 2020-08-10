@@ -8,4 +8,10 @@
 
 ## [References](https://github.com/codestates/Memory_log-client/wiki/7.-References)
 
-## [Project Blueprint](https://github.com/codestates/Memory_log-client/wiki/7.-References)
+## Project Blueprint
+* [Prototype](https://github.com/codestates/Memory_log-client/wiki/Project-Blueprint)
+* [Wireframe]()
+* [API Docs]()
+* [DB Schema]()
+* [Flow Chart]()
+
