@@ -75,7 +75,7 @@
     <ul>
       <li>사용자 위치기반 Geolocation</li>
       <li>사용자 위치에 대한 마커 표시</li>
-      <li>현재 위치 마커에  description</li>
+      <li>현재 위치 마커에 대한 description 마커표시</li>
       </li>
     </ul>
   </li>
@@ -83,8 +83,8 @@
       <li>
     <strong>초기 Config page About 구현</strong>
     <ul>
-      <li>Config page skeleton</li>
-      <li>Modal 을 통한 app 사용법 적용</li>
+      <li>Config page 구현</li>
+      <li>Overlay Modal을 통한 app 사용법 적용</li>
       <li>Meet our Crew basic 구성</li>
       </li>
     </ul>
