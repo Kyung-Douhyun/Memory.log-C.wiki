@@ -9,7 +9,7 @@
 * [Reference Table](https://github.com/codestates/Memory_log-client/wiki/References)
 
 ## Project Blueprint
-* [Prototype](https://github.com/codestates/Memory_log-client/wiki/Prototype)
+* [Proto Design](https://github.com/codestates/Memory_log-client/wiki/Prototype)
 * [UI Design](https://github.com/codestates/Memory_log-client/wiki/UI-Design)
 * [Wireframe](https://github.com/codestates/Memory_log-client/wiki/Wireframe)
 * [API Docs](https://github.com/codestates/Memory_log-client/wiki/API-Documents)
