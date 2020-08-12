@@ -6,7 +6,7 @@
 * [Team Rule](https://github.com/codestates/Memory_log-client/wiki/Home/_edit#team-rules)
 
 ## References
-* [Reference Table](https://github.com/codestates/Memory_log-client/wiki/7.-References)
+* [Reference Table](https://github.com/codestates/Memory_log-client/wiki/References)
 
 ## Project Blueprint
 * [Prototype](https://github.com/codestates/Memory_log-client/wiki/Prototype)
